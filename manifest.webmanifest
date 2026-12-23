@@ -1,0 +1,10 @@
+{
+  "name": "BocMan RolePlay Launcher",
+  "short_name": "BocMan RP",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0a12",
+  "theme_color": "#100b19",
+  "description": "Демонстрационный лаунчер BocMan RolePlay",
+  "icons": []
+}

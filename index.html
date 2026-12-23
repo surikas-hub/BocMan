@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100b19">
+  <meta name="description" content="BocMan RolePlay — официальный игровой лаунчер проекта">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>BocMan RolePlay Launcher</title>
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div class="topline"><span>BOCMAN PROJECT</span><span class="version">LAUNCHER 0.1.0</span></div>
+      <div class="brand">
+        <div class="crown">♛</div>
+        <h1>BOCMAN</h1>
+        <div class="roleplay">ROLEPLAY</div>
+        <p>YOUR CITY. YOUR STORY.</p>
+      </div>
+      <div class="cityline">LOS SANTOS · ROLEPLAY WORLD</div>
+    </header>
+
+    <section class="server panel">
+      <div class="server-icon">▤</div>
+      <div class="server-info">
+        <div class="server-name">BocMan RolePlay</div>
+        <div class="muted">Тестовый сервер</div>
+        <div class="server-state"><i></i><span id="serverStatus">Адрес сервера ещё не настроен</span></div>
+      </div>
+      <span class="pill">DEV</span>
+    </section>
+
+    <section class="auth-actions">
+      <button class="btn secondary" data-modal="login">Войти</button>
+      <button class="btn primary" data-modal="register">Регистрация</button>
+    </section>
+
+    <section class="welcome panel">
+      <div class="gift">✦</div>
+      <div><strong>Добро пожаловать!</strong><p class="muted">Начни свою историю в BocMan RolePlay.</p></div>
+    </section>
+
+    <button class="play-btn" id="playBtn"><span class="play-icon">▶</span> Играть</button>
+    <p class="hint" id="playHint">Игровой клиент и адрес сервера подключим на следующем этапе.</p>
+
+    <nav class="tabs">
+      <button class="tab active" data-tab="home"><b>⌂</b>Главная</button>
+      <button class="tab" data-tab="settings"><b>⚙</b>Настройки</button>
+      <button class="tab" data-tab="news"><b>▤</b>Новости</button>
+      <button class="tab" data-tab="about"><b>ⓘ</b>О проекте</button>
+    </nav>
+
+    <section class="tab-content" id="tabContent" aria-live="polite">
+      <h2>Главная</h2>
+      <p>Это первая тестовая версия лаунчера BocMan RolePlay.</p>
+    </section>
+    <footer>BOCMAN ROLEPLAY · DEVELOPMENT BUILD</footer>
+  </main>
+
+  <dialog id="modal">
+    <form method="dialog" class="modal-card">
+      <button class="close" aria-label="Закрыть">×</button>
+      <h2 id="modalTitle">Вход</h2>
+      <p class="muted" id="modalDescription">Демо-форма. Серверная авторизация пока не подключена.</p>
+      <label>Логин<input autocomplete="username" placeholder="Твой логин"></label>
+      <label>Пароль<input type="password" autocomplete="current-password" placeholder="Пароль"></label>
+      <button class="btn primary" id="demoSubmit" value="cancel">Продолжить</button>
+      <p class="small-note">Пока не вводи реальные пароли: данные никуда не отправляются.</p>
+    </form>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>
